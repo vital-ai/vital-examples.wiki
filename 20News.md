@@ -11,7 +11,7 @@ Instructions:
 1. Copy the domain jar 20news.1.0.0.jar into your $VITAL_HOME/domain-jar directory. [more...](#copy-domain-jar)
 1. Copy the domain ontology into your $VITAL_HOME/domain-ontology directory. [more...](#copy-domain-ontology)
 1. Make sure the dependencies of vitalhadoop and vitalpredict are configured, such as s3cmd and elastic-mapreduce script required for Amazon EMR. [more...](#install-dependencies)
-1. Get a copy of the 20News source data (link provided above).  It's convenient to keep this in $VITAL_HOME/vital-data. [more...](#copy-source-data)
+1. Get a copy of the 20News source data.  It's convenient to keep this in $VITAL_HOME/vital-data. [more...](#copy-source-data)
 1. Decompress the source data, with tar -xvzf 20news-bydate.tar.gz.
 1. The Model URI defined in the 20News Ontology is: --URI--  [more...](#model-uri)
 1. The features of the model are defined via annotations in the ontology. [more...](#model-features)
