@@ -36,6 +36,7 @@ Notes on the Domain Ontology and Taxonomy:
 1. Create taxonomy input file here: taxonomy.txt [more...](#taxonomy-input-file)
 1. Run vitaltaxonomy script to create category individuals [more...](#run-vitaltaxonomy)
 1. Merge individuals into ontology: ontology-merged.owl [more...](#merge-individuals)
+1. Create Domain Jar using VitalSigns [more...](#create-domain-jar)
 1. Note: the convert_20news_to_vitalblock script is dependent on the category names in the original dataset. [more...](#convert-20news-to-vitalblock-script)
 1. Note: the vitalmap script may be used to convert one category name to another. [more...](#vitalmap)
 
@@ -115,6 +116,9 @@ Information on running the vitaltaxonomy script
 
 ## Merge Individuals
 Information on merging the individuals into the ontology.
+
+## Create Domain Jar
+Information on using vitalsigns to create the domain jar from the ontology.
 
 ## Convert 20News to VitalBlock script
 Information on the script
