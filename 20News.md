@@ -31,13 +31,13 @@ Instructions:
 
 Notes on the Domain Ontology and Taxonomy:
 
-1. The source ontology is here: ontology.owl
-1. Add Model URI to ontology
-1. Create taxonomy input file here: taxonomy.txt
-1. Run vitaltaxonomy script to create category individuals
-1. Merge individuals into ontology: ontology-merged.owl
-1. Note: the convert_20news_to_vitalblock script is dependent on the category names in the original dataset.
-1. Note: the vitalmap script may be used to convert one category name to another.
+1. The source ontology is here: ontology.owl [more...](#source-ontology)
+1. Add Model URI to ontology [more...](#add-model-uri)
+1. Create taxonomy input file here: taxonomy.txt [more...](#taxonomy-input-file)
+1. Run vitaltaxonomy script to create category individuals [more...](#run-vitaltaxonomy)
+1. Merge individuals into ontology: ontology-merged.owl [more...](#merge-individuals)
+1. Note: the convert_20news_to_vitalblock script is dependent on the category names in the original dataset. [more...](#convert-20news-to-vitalblock-script)
+1. Note: the vitalmap script may be used to convert one category name to another. [more...](#vitalmap)
 
 
 
@@ -100,6 +100,29 @@ Information about using the model jar in Flow Server here.
 
 ## VitalPredict Bulk Categorization
 Information on using the model jar in bulk categorization
+
+## Source Ontology
+Information on the source ontology
+
+## Add Model URI
+Information on adding model URI
+
+## Taxonomy Input File
+Information on taxonomy input file
+
+## Run VitalTaxonomy
+Information on running the vitaltaxonomy script
+
+## Merge Individuals
+Information on merging the individuals into the ontology.
+
+## Convert 20News to VitalBlock script
+Information on the script
+
+## VitalMap
+Information on the vitalmap script
+
+
 
 
 
