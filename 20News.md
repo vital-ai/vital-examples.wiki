@@ -14,6 +14,7 @@ Instructions:
 1. Get a copy of the 20News source data.  It's convenient to keep this in $VITAL_HOME/vital-data. [more...](#copy-source-data)
 1. Decompress the source data, with tar -xvzf 20news-bydate.tar.gz.
 1. The Model URI defined in the 20News Ontology is: --URI--  [more...](#model-uri)
+1. The Model type is defined in the ontology.  [more...](#model-type)
 1. The features of the model are defined via annotations in the ontology. [more...](#model-features)
 1. Convert the source data into the vital format using the convert_20news_to_vitalblock script. [more...](#convert-to-vitalblock)
 1. Add target nodes to the input data using the insert_20news_target_nodes script. [more...](#insert-target-nodes)
@@ -66,6 +67,9 @@ Instructions for copying source data
 
 ## Model URI
 The Model URI is the identifier for the model.  It will be unique within an ontology.
+
+## Model Type
+The Model Type is defined in the ontology. The type is a combination of the type of model, such as mahout, and the predictive algorithm to use, such as Bayes.
 
 ## Model Features
 The feature of the model are identified using annotations in the ontology.
