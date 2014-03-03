@@ -29,6 +29,7 @@ Instructions:
 1. The model jar file may be used with the vitalpredict scripts for bulk categorization.
 
 Notes on the Domain Ontology and Taxonomy:
+
 1. The source ontology is here: ontology.owl
 1. Add Model URI to ontology
 1. Create taxonomy input file here: taxonomy.txt
