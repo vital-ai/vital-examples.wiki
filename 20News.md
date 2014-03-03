@@ -36,6 +36,6 @@ Notes on the Domain Ontology and Taxonomy:
 1. Run vitaltaxonomy script to create category individuals
 1. Merge individuals into ontology: ontology-merged.owl
 1. Note: the convert_20news_to_vitalblock script is dependent on the category names in the original dataset.
-1. The vitalmap script may be used to convert one category name to another.
+1. Note: the vitalmap script may be used to convert one category name to another.
 
 
