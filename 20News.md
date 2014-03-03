@@ -13,7 +13,7 @@ Instructions:
 1. Make sure the dependencies of vitalhadoop and vitalpredict are configured, such as s3cmd and elastic-mapreduce script required for Amazon EMR.
 1. Get a copy of the 20News source data (link provided above).  It's convenient to keep this in $VITAL_HOME/vital-data.
 1. Decompress the source data, with tar -xvzf 20news-bydate.tar.gz.
-1. The Model URI defined in the 20News Ontology is: <URI>  This is the ID of the model we will produce.
+1. The Model URI defined in the 20News Ontology is: --URI--  This is the ID of the model we will produce.
 1. The features of the model are defined via annotations in the ontology.
 1. Convert the source data into the vital format using the convert_20news_to_vitalblock script.
 1. Add target nodes to the input data using the insert_20news_target_nodes script. This is what the prediction model will attempt to learn using the input features.
