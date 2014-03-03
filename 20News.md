@@ -4,7 +4,7 @@ Source Data: https://github.com/vital-ai/vital-datasets/tree/master/20news
 
 Instructions:
 
-1. Install the vital-install distribution, including setting $VITAL_HOME environment variable.
+1. Install the vital-install distribution, including setting $VITAL_HOME environment variable. [more](#install-vital)
 1. Install the vitalhadoop module in $VITAL_HOME.
 1. Install the vitalpredict module in $VITAL_HOME.
 1. Install the vital-examples module in $VITAL_HOME.
@@ -37,5 +37,10 @@ Notes on the Domain Ontology and Taxonomy:
 1. Merge individuals into ontology: ontology-merged.owl
 1. Note: the convert_20news_to_vitalblock script is dependent on the category names in the original dataset.
 1. Note: the vitalmap script may be used to convert one category name to another.
+
+
+
+## Install Vital
+Instructions for vital-install installation here.
 
 
