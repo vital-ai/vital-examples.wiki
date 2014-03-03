@@ -32,6 +32,7 @@ Instructions:
 Notes on the Domain Ontology and Taxonomy:
 
 1. The source ontology is here: ontology.owl [more...](#source-ontology)
+1. The ontology may be viewed and edited with a GUI such as Protege [more...](#protege)
 1. Add Model URI to ontology [more...](#add-model-uri)
 1. Create taxonomy input file here: taxonomy.txt [more...](#taxonomy-input-file)
 1. Run vitaltaxonomy script to create category individuals [more...](#run-vitaltaxonomy)
@@ -60,8 +61,13 @@ Instructions for copying domain jar here.
 ## Copy Domain Ontology
 Instructions for copying domain ontology here.
 
+Note: only the vitalsigns command makes use of the domain ontology (to produce the domain jar).  However, it's best to keep the current domain ontology in $VITAL_HOME/domain-ontology in sync with the current domain jar.
+
 ## Install Dependencies
 Instructions for installing dependencies here.
+
+s3cmd
+elastic-mapreduce
 
 ## Copy Source Data
 Instructions for copying source data
@@ -104,6 +110,9 @@ Information on using the model jar in bulk categorization
 
 ## Source Ontology
 Information on the source ontology
+
+## Protege
+OWL Ontology editor: http://protege.stanford.edu
 
 ## Add Model URI
 Information on adding model URI
