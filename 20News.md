@@ -5,7 +5,7 @@ Source Data: https://github.com/vital-ai/vital-datasets/tree/master/20news
 Instructions:
 
 1. Install the vital-install distribution, including setting $VITAL_HOME environment variable. [more](#install-vital)
-1. Install the vitalhadoop module in $VITAL_HOME.
+1. Install the vitalhadoop module in $VITAL_HOME. [more](#install-vitalhadoop)
 1. Install the vitalpredict module in $VITAL_HOME.
 1. Install the vital-examples module in $VITAL_HOME.
 1. Copy the domain jar 20news.1.0.0.jar into your $VITAL_HOME/domain-jar directory.
@@ -42,5 +42,10 @@ Notes on the Domain Ontology and Taxonomy:
 
 ## Install Vital
 Instructions for vital-install installation here.
+
+## Install VitalHadoop
+Instructions for vitalhadoop installation here.
+
+
 
 
