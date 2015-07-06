@@ -8,7 +8,7 @@ Current Examples:
 1. MovieLens Recommendation
 1. Enron Dataset
 1. Application Template
-
+1. vert.x webapp with sample modules [Vert.x Modules](Vert.x-Modules)
 
 Old Examples:
 
