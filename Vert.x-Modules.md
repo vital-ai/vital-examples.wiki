@@ -29,7 +29,7 @@ Vital-vertx-launcher is part of vital-vertx product.
         &lt;vital.vertx.home&gt;/vitalservice-vertx-mod/$ mvn clean package install
         &lt;vital.vertx.home&gt;/vital-vertx-launcher/$ mvn clean package
 
-1. Download [vitalhome-sample](https://github.com/vital-ai/vitalhome-sample) project containing domain ontologies with pre-built groove jars and json schemas (referenced as **lt;vital.home.sample&gt;**). Copy domain groovy jars into $VITAL_HOME
+1. Download [vitalhome-sample](https://github.com/vital-ai/vitalhome-sample) project containing domain ontologies with pre-built groove jars and json schemas (referenced as **&lt;vital.home.sample&gt;**). Copy domain groovy jars into $VITAL_HOME
 
         ~$ git clone https://github.com/vital-ai/vitalhome-sample.git
         ~$ cp <vital.home.sample>/domain-groovy-jar/* $VITAL_HOME/domain-groovy-jar/
