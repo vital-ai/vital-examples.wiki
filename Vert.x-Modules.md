@@ -13,7 +13,7 @@ We created a few sample vert.x modules that can be installed in a vert.x environ
 * VDK software
 
 All sample modules require the following vert.x modules
-* vital-ai~vitalservice-vertx-mod~0.2.252 (Vital AI) [vitalservice-vertx-mod](https://github.com/vital-ai/vital-vertx/tree/rel-0.2.250/vitalservice-vertx-mod)
+* vital-ai~vitalservice-vertx-mod~0.2.253 (Vital AI) [vitalservice-vertx-mod](https://github.com/vital-ai/vital-vertx/tree/rel-0.2.250/vitalservice-vertx-mod)
 * io.vertx~mod-web-server~2.0.0-final (Vert.x) [mod-web-server](https://github.com/vert-x/mod-web-server)
 
 Enron and Movie Recommendations JS App also require Vital AI Javascript library
@@ -46,7 +46,7 @@ Vital-vertx-launcher is part of vital-vertx product.
 
 1. Copy all modules descriptors to vital-vertx-launcher/mods
 
-        ~$ cp -r <vital.vertx.home>/vitalservice-vertx-mod/mods/vital-ai~vitalservice-vertx-mod~0.2.252 <vital.vertx.home>/vital-vertx-launcher/mods/
+        ~$ cp -r <vital.vertx.home>/vitalservice-vertx-mod/mods/vital-ai~vitalservice-vertx-mod~0.2.253 <vital.vertx.home>/vital-vertx-launcher/mods/
         ~$ cp -r <vital.examples.home>/amazon-echo-humor-app/mods/vital-examples~amazon-echo-humor-app~0.0.1 <vital.vertx.home>/vital-vertx-launcher/mods/
         ~$ cp -r <vital.examples.home>/enron-js-app/mods/vital-examples~enron-js-app~0.0.1 <vital.vertx.home>/vital-vertx-launcher/mods/
         ~$ cp -r <vital.examples.home>/movie-recommendations-js-app/mods/vital-examples~movie-recommendations-js-app~0.0.1  <vital.vertx.home>/vital-vertx-launcher/mods/
@@ -106,27 +106,27 @@ Vital-vertx-launcher is part of vital-vertx product.
 
 1. Create common vertx launcher config file (&lt;vital.vertx.home&gt;/vital-vertx-launcher/app.config)
 
-        "vital-ai~vitalservice-vertx-mod~0.2.252"  {
+        "vital-ai~vitalservice-vertx-mod~0.2.253"  {
           enabled: true
           instances: 1
           profile: vitaldevelopmentprime
         }
     
         "vital-examples~enron-js-app~0.0.1" {
-          dependencies: ["vital-ai~vitalservice-vertx-mod~0.2.252"]
+          dependencies: ["vital-ai~vitalservice-vertx-mod~0.2.253"]
           enabled: true
           instances: 1
         }
         
         "vital-examples~movie-recommendations-js-app~0.0.1" {
-          dependencies: ["vital-ai~vitalservice-vertx-mod~0.2.252"]
+          dependencies: ["vital-ai~vitalservice-vertx-mod~0.2.253"]
           enabled: true
           instances: 1
         }
         "io.vertx~mod-web-server~2.0.0-final" {
     
           #do not let the webserver/websocket start before vitalservice is ready
-          dependencies: ["vital-ai~vitalservice-vertx-mod~0.2.252"]
+          dependencies: ["vital-ai~vitalservice-vertx-mod~0.2.253"]
           enabled: true
           instances: 1
           web_root: "<vital.vertx.home>/vital-vertx-launcher/web"
