@@ -24,9 +24,10 @@ Enron and Movie Recommendations JS App also require Vital AI Javascript library
 We also created a simple [vert.x launcher module/application](https://github.com/vital-ai/vital-vertx/tree/rel-0.2.250/vital-vertx-launcher) that simplifies managing and running vert.x modules
 Vital-vertx-launcher is part of vital-vertx product.
 
-1. Install vital-vertx product. VDK installer installs the vital-vertx in $VITAL_HOME/vital-vertx directory but it is not a requirement. vital-vertx location will be referenced as **&lt;vital.vertx.home&gt;**. Build and install vitaservice-vertx-mod:
+1. Install vital-vertx product. VDK installer installs the vital-vertx in $VITAL_HOME/vital-vertx directory but it is not a requirement. vital-vertx location will be referenced as **&lt;vital.vertx.home&gt;**. Build and install vitaservice-vertx-mod and vital-vertx-launcher:
 
       &lt;vital.vertx.home&gt;/vitalservice-vertx-mod/$ mvn clean package install
+      &lt;vital.vertx.home&gt;/vital-vertx-launcher/$ mvn clean package
 
 1. Download [vital-examples](https://github.com/vital-ai/vital-examples) project and build the sample projects. vital-examples location will be referenced as **&lt;vital.examples.home&gt;**.
 
@@ -44,8 +45,15 @@ Vital-vertx-launcher is part of vital-vertx product.
 
       ~$ cp &lt;vital.home.sample&gt;/domain-groovy-jar/* $VITAL_HOME/domain-groovy-jar/
 
+1. Copy all modules descriptors to vital-vertx-launcher/mods
 
+      ~$ cp -r &lt;vital.vertx.home&gt;/vitalservice-vertx-mod/mods/vital-ai~vitalservice-vertx-mod~0.2.252 &lt;vital.vertx.home&gt;/vital-vertx-launcher/mods/
 
+      ~$ cp -r &lt;vital.examples.home&gt;/amazon-echo-humor-app/mods/vital-examples~amazon-echo-humor-app~0.0.1 &lt;vital.vertx.home&gt;/vital-vertx-launcher/mods/
+
+      ~$ cp -r &lt;vital.examples.home&gt;/enron-js-app/mods/vital-examples~enron-js-app~0.0.1 &lt;vital.vertx.home&gt;/vital-vertx-launcher/mods/
+
+      ~$ cp -r &lt;vital.examples.home&gt;/movie-recommendations-js-app/mods/vital-examples~movie-recommendations-js-app~0.0.1 &lt;vital.vertx.home&gt;/vital-vertx-launcher/mods/
  
 
 
